@@ -1,0 +1,9 @@
+[project]
+name = "tooth-socket-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "trimesh>=4.12.2",
+]

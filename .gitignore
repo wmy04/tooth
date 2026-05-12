@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv
+
+# Local environment files
+.env
+.env.*
+
+# Generated model and visualization outputs
+第一左前磨牙_牙根截取.stl
+第一左前磨牙_目标窝洞.stl
+第一左前磨牙_供牙与窝洞.stl
+第一左前磨牙_间隙可视化.ply
+间隙曲线.png
